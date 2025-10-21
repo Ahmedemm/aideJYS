@@ -1,4 +1,4 @@
-import{c as o,r as a,j as e}from"./index-49uYlkrT.js";import{B as c}from"./book-open-56r4DJIO.js";/**
+import{c as o,r as a,j as e}from"./index-C2LsoHD5.js";import{B as c}from"./book-open-CIRL0oU-.js";/**
  * @license lucide-react v0.474.0 - ISC
  *
  * This source code is licensed under the ISC license.
@@ -10,4 +10,4 @@ import{c as o,r as a,j as e}from"./index-49uYlkrT.js";import{B as c}from"./book-
                 prose-strong:text-slate-900 prose-strong:font-semibold\r
                 prose-ul:my-4 prose-ul:space-y-2 prose-li:text-slate-700\r
                 prose-ol:my-4 prose-ol:space-y-2`,children:r.map(s=>e.jsxs("section",{id:s.id,className:"mb-16 last:mb-0 scroll-mt-32",children:[e.jsx("h2",{className:"text-2xl md:text-3xl font-bold text-slate-900 mb-6 pb-3 border-b-2 border-slate-200",children:s.title}),e.jsx("div",{children:s.content})]},s.id))}),e.jsxs("div",{className:"border-t border-slate-200 bg-slate-50 p-6 sm:p-8 rounded-b-2xl",children:[e.jsx("h3",{className:"text-xl font-semibold text-slate-900 mb-3",children:"Prêt à passer à l'action ? 🚀"}),e.jsx("p",{className:"text-slate-700 mb-6",children:"Maintenant que vous avez parcouru ce guide, il est temps de mettre en pratique ! Commencez par notre diagnostic pour identifier vos priorités."}),e.jsxs("div",{className:"flex flex-col sm:flex-row gap-3",children:[e.jsx("a",{href:"/diagnostic",className:"inline-flex items-center justify-center px-6 py-3 rounded-lg bg-slate-900 text-white hover:bg-slate-800 font-semibold transition-colors",children:"Faire le diagnostic"}),e.jsx("a",{href:"/ressources",className:"inline-flex items-center justify-center px-6 py-3 rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-100 font-medium transition-colors",children:"Explorer les ressources"})]})]})]})})]})})]})}export{x as default};
-//# sourceMappingURL=Guide-B9_2yze3.js.map
+//# sourceMappingURL=Guide-jsNdLwN7.js.map

@@ -1,0 +1,4 @@
+import{j as e}from"./index-C2LsoHD5.js";function o({id:r,title:s,icon:a,children:t}){return e.jsx("section",{id:r,className:"relative overflow-hidden rounded-3xl bg-white p-6 sm:p-8 shadow-sm border border-slate-200",children:e.jsxs("div",{className:"relative",children:[s&&e.jsxs("div",{className:"flex items-center gap-3 mb-4",children:[a&&e.jsx(a,{className:"w-6 h-6 text-slate-700"}),e.jsx("h2",{className:"text-2xl md:text-3xl font-bold text-slate-900",children:s})]}),e.jsx("div",{className:"leading-relaxed text-slate-700",children:t})]})})}function d({children:r,className:s=""}){return e.jsx("div",{className:`group bg-white/80 backdrop-blur-sm rounded-2xl border border-slate-200/60 p-6 
+      hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 hover:border-slate-300/80
+      transition-all duration-300 ${s}`,children:r})}export{d as C,o as S};
+//# sourceMappingURL=Card-B9iDAY8Q.js.map
